@@ -1,0 +1,16 @@
+[project]
+name = "nizoryah-couture"
+version = "1.0.0"
+description = "Application de gestion atelier Nizoryah Couture"
+requires-python = ">=3.9"
+dependencies = [
+    "flet",
+    "fpdf2",
+]
+
+[tool.flet]
+org = "com.nizoryah"
+product = "Nizoryah Couture"
+
+[tool.flet.android]
+screen_orientation = "portrait"
